@@ -3,12 +3,12 @@
 3. Add barriers to using resources for tasks other than the current one.
 Tuesday:
 []Europa school report
-[]eSIM conversion
 []Fai Chan is who? get them gifts, apparently
 []Decorate wall
 Monday:
 []Send Ebay parcel, mail to Elira
     []Buy Dishwasher tablets
+[]Buy bottle cage
 []Collect SBS parcels x2 (DPD + Royal mail)
     []Refund bike tracker at SBS
 []Make license replacement request
@@ -17,7 +17,6 @@ Monday:
     []Order appropriate powder (linseed oil optional)
 []Buy return ticket on the 26 or 27/12
 []Splitwise
-[]Buy bottle cage
 Wednesday:
 []3D printed bike seat tracker
 []Footstool for toilet
