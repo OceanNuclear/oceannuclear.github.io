@@ -3,17 +3,16 @@
 3. Add barriers to using resources for tasks other than the current one.
 Wednesday:
 []Fragrance for flat
-[]Wash bike, fuel up
 []Buy return ticket on the 26 or 27/12
 []Glow in the dark paint research
     []Order appropriate powder (linseed oil optional)
 []Make license replacement request
+[]3D printed bike seat tracker
 Thursday:
 []Foil selector
 []Write openmc benchmarker
 []Europa school report
 Friday:
-[]3D printed bike seat tracker
 []Decorate wall
 []Conversation over Coffee: Laura Widger
 []clutch strategies analysis
