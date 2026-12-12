@@ -1,23 +1,24 @@
 1. YT podcast playlist, YT Subscriptions, post-rock, SoundCloud.
 2. Executive planning session daily
 3. Add barriers to using resources for tasks other than the current one.
-Wednesday:
-[]Fragrance for flat
-[]Buy return ticket on the 26 or 27/12
-[]Glow in the dark paint research
-    []Order appropriate powder (linseed oil optional)
-[]Make license replacement request
-[]3D printed bike seat tracker
-Thursday:
-[]Foil selector
-[]Write openmc benchmarker
-[]Europa school report
-Friday:
-[]Decorate wall
-[]Conversation over Coffee: Laura Widger
-[]clutch strategies analysis
 Saturday:
+[]Amazon order
+    []Glow in the dark paint research
+    - linseed oil?
+[]CulBUG survey
+[]Buy return ticket on the 26 or 27/12
+[]Make license replacement request
+[]Buy pompom
+[]Answer Will
+[]Foil selector
+
+[]3D printed bike seat tracker
+[]Bike tyre swap
 []Mark the bikes according to the TVP advice
+Sunday:
+[]Decorate wall
+[]clutch strategies analysis
+
 []TVP complaint
     - /home/ocean/Documents/Work/65.BikeTheft/Retrieval-2026-10/TVP-complaint.txt
 []Sell bike on ebay
