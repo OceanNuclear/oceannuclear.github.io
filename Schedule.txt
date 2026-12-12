@@ -13,12 +13,12 @@ Saturday:
 []3D printed bike seat tracker
 []Mark the bikes according to the TVP advice
 Sunday:
+[]Sell Garmin on eBay
 []Buy CO2 gas canisters from Sports Direct
 []Test all bikes - use bike hub
 
 []Decorate wall
-[]clutch strategies analysis
-
+[]Clutch strategies analysis
 []TVP complaint
     - /home/ocean/Documents/Work/65.BikeTheft/Retrieval-2026-10/TVP-complaint.txt
 []Sell bike on ebay
