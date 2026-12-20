@@ -1,15 +1,8 @@
 1. YT podcast playlist, YT Subscriptions, post-rock, SoundCloud.
 2. Executive planning session daily
 3. Add barriers to using resources for tasks other than the current one.
-[]CulBUG survey
-[]Motorcycle chain lube up
-    []Put the stuff back into the topbox
-[]Swap bike frame bag
-[]Sell Garmin on eBay
-[]Swap front tyre with rear
-[]Hang out with Christian?
-[]Bike hub: new inner tube
 Saturday:
+[]Sell Garmin on eBay
 []Make license replacement request (1 hour)
 []3D printed bike seat tracker
 []Mark the bikes according to the TVP advice
@@ -20,6 +13,8 @@ Sunday:
     - /home/ocean/Documents/Work/65.BikeTheft/Retrieval-2026-10/TVP-complaint.txt
 []Sell bike on ebay
 []Build bed
+Monday:
+[]Get shoes from site
 Sunday:
 []Install Frankie's app
 []Pot plants
