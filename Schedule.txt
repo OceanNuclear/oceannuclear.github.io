@@ -7,6 +7,9 @@
 []Sell bike
 []Make license replacement request (1 hour)
 []Mark the bikes according to the TVP advice
+
+[]Clutch strategies analysis
+[]Do one of the three things: foilselector step3, OpenMC simulation, Bateman paper
 Sunday:
 []10W30 oil
 []Collect axle from Marshall
@@ -16,7 +19,6 @@ Sunday:
 []Carve stone stamp
 
 []Decorate wall
-[]Clutch strategies analysis
 []TVP complaint
     - /home/ocean/Documents/Work/65.BikeTheft/Retrieval-2026-10/TVP-complaint.txt
 []Sell bike on ebay
