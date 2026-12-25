@@ -9,7 +9,7 @@
 []Mark the bikes according to the TVP advice
 
 []Clutch strategies analysis
-[]Do one of the three things: foilselector step3, OpenMC simulation, Bateman paper
+[]Choose: foilselector step3, OpenMC simulation, Bateman paper, Athoy's bug: overlap checking
 Sunday:
 []10W30 oil
 []Collect axle from Marshall
