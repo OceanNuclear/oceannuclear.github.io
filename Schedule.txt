@@ -3,19 +3,20 @@
 3. Add barriers to using resources for tasks other than the current one.
 []Birthday lunch
 []Collect axle from Marshall
+[]Sort JD Gym membership
 
 []Write card for Jane
 []Reply to Nat
 []Make license replacement request (1 hour)
 []GP
+[]Sell on ebay:
+    - Decathlon paddle
+    - Garmin on eBay
+    - Board Unc
 []Donate chair, buy chair?
-[]JD Gym membership
-[]Buy steam game
-[]Sell Decathlon paddle, Bike cover?
-[]Sell Garmin on eBay
-[]Sell bike on eBay
-
+[]Buy Steam game
 []Mark the bikes according to the TVP advice
+
 []Choose: foilselector step3, OpenMC simulation, Bateman paper, Athoy's bug: overlap checking
 Sunday:
 []3D printed bike seat tracker
