@@ -1,17 +1,20 @@
 1. YT podcast playlist, YT Subscriptions, post-rock, SoundCloud.
 2. Executive planning session daily
 3. Add barriers to using resources for tasks other than the current one.
-[]Send pics of Flo
-[]Get fidget spinner from IKEA
-[]Donate chair, buy chair?
-[]10W30 oil
+[]Birthday lunch
 []Collect axle from Marshall
 
+[]Write card for Jane
+[]Reply to Nat
+[]Make license replacement request (1 hour)
+[]GP
+[]Donate chair, buy chair?
+[]JD Gym membership
 []Buy steam game
 []Sell Decathlon paddle, Bike cover?
 []Sell Garmin on eBay
-[]Sell bike
-[]Make license replacement request (1 hour)
+[]Sell bike on eBay
+
 []Mark the bikes according to the TVP advice
 []Choose: foilselector step3, OpenMC simulation, Bateman paper, Athoy's bug: overlap checking
 Sunday:
@@ -21,7 +24,6 @@ Sunday:
 []Decorate wall
 []TVP complaint
     - /home/ocean/Documents/Work/65.BikeTheft/Retrieval-2026-10/TVP-complaint.txt
-[]Sell bike on ebay
 []Build bed
 Sunday:
 []Install Frankie's app
